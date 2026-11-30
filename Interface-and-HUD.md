@@ -11,6 +11,8 @@ While you're in a run, the panel at the **top left** shows:
 - **heat**, the Bandit **alarm level**, timers of active artifacts (Kill Multiplier, Guard Summon…), an armed Insurance Seal or Cursed Coin,
 - your **banner's** live counter (souls, momentum, oath, duel, charge, focus).
 
+In a party, the **party HUD** below it shows each teammate: head, name, health bar and a row of their active potion effects.
+
 > 📷 *Screenshot: the HUD in a run*
 <!-- ![HUD](images/hud.png) -->
 

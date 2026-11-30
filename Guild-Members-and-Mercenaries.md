@@ -5,6 +5,10 @@ The **Guild Members** hall (rank 1) shows the Guild's roster: **12 raiders**, ea
 > 📷 *Screenshot: the roster and Notice Board*
 <!-- ![Guild Members](images/guild-members.png) -->
 
+## The Players tab (servers)
+
+On a server, a **Players** tab next to Mercenaries lists everyone who has played: online players first (green dot, in town or the map they're in), then offline players greyed out with when they were last on. Hover a name to see their **rank**, **last seen** time and **runs played**. Scroll with the mouse wheel.
+
 ## The Notice Board
 
 The left page is the **Notice Board**: the newest 40 posts. Members leave on their own expeditions and post when they go and when they come back: a plain return, something they **found**, someone they **met**, a **funny** mishap, and often a **rumour** about a dungeon's secrets. Rescues, wounds, promotions and your banner mastery go on it too.

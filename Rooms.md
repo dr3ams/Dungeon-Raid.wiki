@@ -13,7 +13,7 @@ A stage is built from rooms, picked fresh every time. Here's what you can run in
 | **Quiet rooms** | No enemies: a garden, a library, a campfire rest (it heals), points of interest with lore. |
 | **Puzzle rooms** | A parkour climb to a chest, levers, a jumping puzzle. Puzzle rewards can be [uniques](Uniques-and-the-Ledger). |
 | **Chaos shrine** | A crying-obsidian chapel (at most one per stage). Each player may touch it once: something good, something bad, or nothing. |
-| **Treasure room** | A dead end with vault chests. Rich chests give extra supplies. |
+| **Treasure room** | A dead end with vault chests: runes, maps, food and usually a [Loot Crate](Loot-Crates). Rich chests give extra supplies. |
 | **Merchant room** | A merchant sells for vault tokens. Some themes have their own trader. |
 | **Boss room** | The boss hall. Locked until the boss dies. |
 

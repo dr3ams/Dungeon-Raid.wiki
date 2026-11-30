@@ -1,6 +1,6 @@
 # Loot Tables
 
-Dungeon chests, bosses and payouts use normal vanilla loot tables, so anything a loot table can do works here. Dungeon Raid adds two loot functions, one condition, and a few tables to know about.
+Dungeon chests, bosses and payouts use normal vanilla loot tables, so anything a loot table can do works here. Dungeon Raid adds two loot functions, two conditions, and a few tables to know about.
 
 ## Tables the mod uses
 
@@ -10,6 +10,7 @@ Dungeon chests, bosses and payouts use normal vanilla loot tables, so anything a
 | `dungeonraid:chests/treasure_vault` | Treasure room vaults |
 | `dungeonraid:entities/boss_bonus` | Rolled on top of **every** boss's own drops |
 | `dungeonraid:entities/boss/<theme>` | Extra drops for one theme's boss |
+| `dungeonraid:crates/common` … `/legendary` | What each Loot Crate rolls (once per item it opens into) |
 | `dungeonraid:kits/starter` | The Starter Kit |
 | `dungeonraid:payout/default` | Payout rolls, only when the config's `item_rewards` is on |
 
@@ -47,6 +48,40 @@ Only lets an entry drop when the player's raid rank is in range:
 ```json
 { "type": "minecraft:item", "name": "minecraft:diamond",
   "conditions": [ { "condition": "dungeonraid:rank", "min": 4 } ] }
+```
+
+## `dungeonraid:map_tier` — a loot condition
+
+Only lets an entry drop when the loot is rolled in a run whose current map is tier `min`–`max` (both optional). It reads the loot's position (chests, mob and boss drops); outside the dungeon the tier counts as 0.
+
+```json
+{ "type": "minecraft:item", "name": "dungeonraid:lootbox_legendary",
+  "conditions": [ { "condition": "dungeonraid:map_tier", "min": 3 } ] }
+```
+
+## Loot Crates
+
+A crate file `data/<namespace>/dungeonraid/crate/<id>.json` says which table a crate rolls, which key opens it, and how many items an opening gives. The item `dungeonraid:lootbox_<id>` opens crate `dungeonraid:<id>` (common, rare, epic, legendary).
+
+```json
+{
+  "loot_table": "dungeonraid:crates/common",
+  "key": "dungeonraid:key_common",
+  "color": "#E8E2D4",
+  "tiers": [
+    { "id": "single", "item_count": 1, "base_weight": 65, "luck_weight_bonus": -5,
+      "primary_color": "#B0BEC5", "beam_count": 4, "buildup_seconds": 1.4, "shake_intensity": 3.5, "particle_style": "sparks" },
+    { "id": "triple", "item_count": 3, "base_weight": 30, "luck_weight_bonus": 4, "primary_color": "#FFD54F" }
+  ]
+}
+```
+
+- `tiers`: one is rolled per opening by `base_weight + luck × luck_weight_bonus`; `item_count` (1–12) is how many times the table is rolled. The rest is the look: `rainbow_beams`, `beam_count`, `buildup_seconds`, `shake_intensity`, `particle_style` (`sparks`, `confetti`, `prism_burst`), `buildup_sound`, `pop_sound`, `finale_sound`. Tier names come from lang `tier.dungeonraid.crate.<id>`.
+- Leave out `key` to let a crate open without one.
+- **Add your pack's materials** to the item tags the crate tables use, rather than editing the tables: `dungeonraid:crate/common_metals`, `common_minerals`, `common_drops`, `rare_metals`, `rare_gems`, `rare_drops`, `epic_materials`, `legendary_materials`. Mark modded entries `"required": false` so a missing mod is skipped:
+
+```json
+{ "replace": false, "values": [ { "id": "create:zinc_ingot", "required": false } ] }
 ```
 
 ## Example: a crypt chest

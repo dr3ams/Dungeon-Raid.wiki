@@ -25,6 +25,7 @@ Operator commands (permission level 2) for building and testing content.
 | `/dungeonraid event stop` | Ends the running event |
 | `/dungeonraid boss <id> [0-3]` | Spawns a modelled boss at a phase |
 | `/dungeonraid adminkit` | God-mode effects and netherite gear for testing fights |
+| `/dungeonraid stats` | Opens **Server stats**: players, open runs, TPS and this mod's cost per tick. It only measures while the window is open |
 
 ## Players and progress
 

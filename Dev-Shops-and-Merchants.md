@@ -8,7 +8,7 @@ There are three kinds of shop, each with its own file:
 | **Provisioner** | Guild Hall, rank 2 | Midnight (per player) | `provisioner/*.json` (**all files are merged**) |
 | **Dungeon merchants** | Merchant rooms in a run | Per merchant room | `merchant/<id>.json` |
 
-You can also edit all three visually in the [room editor's](Dev-Themes-and-Rooms#the-in-game-room-editor) loot tabs.
+You can also edit them visually in the [room editor's](Dev-Themes-and-Rooms#the-in-game-room-editor) Tools sidebar (Shops: Merchants, Shop and Provisioner).
 
 ## Controller shop — `shop/<id>.json`
 

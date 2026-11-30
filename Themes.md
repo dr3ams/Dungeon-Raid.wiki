@@ -24,6 +24,20 @@ See [Hazards](Hazards) for how each hazard works and how to counter it, [Bosses]
 ## The places
 
 > 📷 *Optional: one screenshot per theme*
+<!-- ![Bandit Hideout](images/theme-bandit_hideout.png) -->
+<!-- ![Beehive Burrow](images/theme-beehive_burrow.png) -->
+<!-- ![Cherry Shrine](images/theme-cherry_shrine.png) -->
+<!-- ![Mushroom Grotto](images/theme-mushroom_grotto.png) -->
+<!-- ![Sewer Tunnels](images/theme-sewer_tunnels.png) -->
+<!-- ![Overgrown Crypt](images/theme-overgrown_crypt.png) -->
+<!-- ![Cryo Vault](images/theme-cryo_vault.png) -->
+<!-- ![Jungle Temple](images/theme-jungle_temple.png) -->
+<!-- ![Shifting Ziggurat](images/theme-shifting_ziggurat.png) -->
+<!-- ![Ashen Foundry](images/theme-ashen_foundry.png) -->
+<!-- ![Dwarven Mine](images/theme-dwarven_mine.png) -->
+<!-- ![Amethyst Geode](images/theme-amethyst_geode.png) -->
+<!-- ![Oxidized Bastion](images/theme-oxidized_bastion.png) -->
+<!-- ![Deep Dark](images/theme-deep_dark.png) -->
 
 - **Sewer Tunnels.** The drainage works of a city that no longer stands above it: brick vaults, iron grates, outfall pipes and stagnant channels.
 - **Amethyst Geode.** A natural cavity that crystallised for ages. Nobody built it; somebody found it.

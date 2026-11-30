@@ -42,4 +42,4 @@ Every player in the run gets **1 Boss Mark** whenever a stage boss dies, any tie
 
 ## Loot
 
-Chests, bosses and elites drop normal loot too: gear, food, potions, runes, maps, keys, lore notes and sometimes [uniques](Uniques-and-the-Ledger). Higher tiers and a reward multiplier above 1 add extra loot rolls.
+Chests, bosses and elites drop normal loot too: food, potions, runes, maps, keys, lore notes and sometimes [uniques](Uniques-and-the-Ledger). Materials come packed in [Loot Crates](Loot-Crates) you open at home. Higher tiers and a reward multiplier above 1 add extra loot rolls.

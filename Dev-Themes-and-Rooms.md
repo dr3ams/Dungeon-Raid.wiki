@@ -126,7 +126,12 @@ This writes the template and a room file into the world's datapack `dungeonraid_
 Creative operators outside the dungeon can open the **room editor** (New · Load · Save · Clear):
 - **New:** pick a name, theme, kind, cell shape and height and get a walled shell with door markers to build in.
 - **Save:** first opens the room's settings (weight, enemies, budget, loot table, merchant), then saves and reloads.
-- Four **loot tabs** on the left edge edit chest loot tables, boss drops, merchants and the controller shop visually: drag items into rows, scroll for weight, set counts and prices. **Odds** shows each slot's real chance. Saved files go to `<world>/datapacks/dungeonraid_editor/` (old versions in `backups/`).
+- A **Tools** sidebar on the left, in four sections:
+  - **Loot:** chest loot tables, boss drops and **Loot crates** (each crate's key and tiers, and the table it rolls). Drag items into rows, scroll for weight, set counts. **Odds** shows each slot's real chance.
+  - **Shops:** merchants, and **Shop and Provisioner** (the controller shop and the Guild Provisioner's offers: tokens, supplies, rank, stock, group and offers per day).
+  - **Tuning:** the **Map tier tuner** (every tier's values side by side; Copy gives ready-to-paste files) and the **Rank curve tuner** (time to reach each rank for a run you measured; Save to file writes the curve).
+  - **Server:** **Server stats** (players, open runs and this mod's cost per tick, live; also `/dungeonraid stats`).
+- Saved files go to `<world>/datapacks/dungeonraid_editor/` (old versions in `backups/`) and the data is reloaded.
 
 ## Theme props
 

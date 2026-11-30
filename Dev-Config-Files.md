@@ -10,6 +10,7 @@ Config files are in `config/raid/` and are made the first time the game runs. Th
 | `dungeonraid-events.toml` | `[room_events]`, `[chests]` (curses, guardians, mimics, loot explosions), `[rival_raiders]` |
 | `dungeonraid-bossphases.toml` | One section per boss: phase thresholds, damage, effect length, intensity and each boss's attacks |
 | `dungeonraid-artifacts.json` | Each artifact: on/off, uses per run and per stage, its numbers |
+| `dungeonraid-client.toml` | Client only: `[crates] animation_style` (`CHEST`, `WHEEL` or `ROULETTE`) for [Loot Crates](Loot-Crates) |
 
 ## Examples
 

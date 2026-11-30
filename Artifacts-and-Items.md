@@ -80,6 +80,8 @@ Bought with vault tokens (most in the controller shop; Cursed Coin, Insurance Se
 
 ## Keys
 
+For the Common, Rare, Epic and Legendary crate keys, see [Loot Crates](Loot-Crates).
+
 | Item | What it does |
 |---|---|
 | **Vault Key** | Opens a Vault Gate or Sealed Copper Gate (used up). The Dwarven Mine's Foreman always carries one. |

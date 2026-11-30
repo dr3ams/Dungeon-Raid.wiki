@@ -17,12 +17,13 @@ A daily shop, **your own stock**, shown as a grid in the Guild book. Hover an it
 | Maps (3–6) | Tier 3–5 maps with modifiers (higher tiers at higher ranks) |
 | Artifacts (1–2) | Cursed Coin, Insurance Seal, Second Wind |
 | Keys (1–2) | Vault Key, Lock Breaker, Drain Key |
+| Crate keys (2–3) | Common, Rare (rank 2), Epic (rank 4), Legendary (rank 7) [Loot Crate](Loot-Crates) keys |
 | Hazard gear (2–4) | Wards for the hazards you've unlocked, Lye Soap, Waders, Forager's Mask |
 | Books, potions, vanilla goods | Enchanted books, potions and useful items |
 
 - **Prices** can be vault tokens, supplies and/or runes. Runes are taken from the controller's storage first, then your inventory. Purchases go to the controller's storage, then your inventory.
 - **Daily deal:** one offer a day is **30% off** (gold frame, % badge).
-- **Members' finds:** Guild members come back from expeditions with loot; some of it shows up in everyone's Provisioner for one day only (green frame, ! badge, "Brought back by Kestrel from the Cryo Vault").
+- **Members' finds:** Guild members come back from expeditions with loot; now and then (up to 3 finds a day) it shows up in everyone's Provisioner for one day only (green frame, ! badge, "Brought back by Kestrel from the Cryo Vault").
 - Higher ranks get **more offers a day**.
 - The **Merchant's Friend** perk doesn't apply here (it's for dungeon merchants).
 
@@ -40,6 +41,7 @@ Contracts are jobs posted on your board. Accept them, do them in your runs, and 
 
 **Buttons**
 - **Accept** / **Abandon** (abandoning resets progress).
+- When a contract finishes in a run you get a chat line and a banner on the action bar. Back in town (and when you log in), chat reminds you of every contract waiting to be claimed.
 - **Claim Rewards** when it says *Ready!* A finished but unclaimed contract is paid automatically at midnight.
 - **Reroll** replaces an offered contract with another. From rank 3 you get one free reroll a day; after that each costs 10 supplies.
 

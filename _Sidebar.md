@@ -26,6 +26,7 @@
 **Items**
 - [Uniques and the Ledger](Uniques-and-the-Ledger)
 - [Artifacts and Items](Artifacts-and-Items)
+- [Loot Crates](Loot-Crates)
 
 **The Dungeon Guild**
 - [Overview](The-Dungeon-Guild)

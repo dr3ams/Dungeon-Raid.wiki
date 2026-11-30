@@ -28,6 +28,7 @@ Mobs are scaled to the **highest rank** among the players inside, not to the num
 
 - **Downed and revive:** a killing blow puts you down instead of killing you, and a teammate can get you back up. See [Death, Downed and Revive](Death-Downed-and-Revive).
 - **Co-op boons:** some boons only show up when the run has two or more players. See [Boons](Boons).
+- **Party HUD:** under the run panel, each teammate's head, name and health, and small icons of their active potion effects (harmful ones underlined red, blinking when about to run out).
 - **Party alerts:** when a teammate dies, the party is told, and a trail leads back to where it happened.
 - **Party boons view:** see what your teammates have picked.
 - **Standard-Bearer banner:** a support banner that buffs everyone near you. See [Banners](Banners).
