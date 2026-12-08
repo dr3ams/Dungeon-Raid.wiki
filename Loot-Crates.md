@@ -29,6 +29,7 @@ In the mod's client settings you can pick the animation: **Chest** (a chest on a
 
 - **Treasure chests**: most hold one. Common and Rare on any map; **Epic** from tier 2 maps, **Legendary** from tier 3.
 - **Bosses**: every boss drops one, better on higher tiers.
+- **Elites**: sometimes drop a Common or Rare crate. The chance is small on tier 1 maps and grows with the map tier and the run's heat.
 
 ## Where keys come from
 

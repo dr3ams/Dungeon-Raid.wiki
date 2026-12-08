@@ -21,6 +21,10 @@ Every 2 heat also brings tougher enemy variants earlier, as if the map were one 
 
 Heat doesn't change the points per kill, but deeper stages mean more kills, more bosses, more Boss Marks, more boons and more loot, all in one run. The question is always: one more stage, or cash out?
 
+## Starting hot
+
+From raid rank 2, a **Rune of Embers** on your map ([pact runes](Runes#pact-runes)) makes the run **start** 1 heat hotter. Stack them: one per two ranks, up to 5. It's the same heat: tougher mobs, more of them, and harder enemies sooner.
+
 ## Things that play with heat
 
 | Thing | Effect |

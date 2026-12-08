@@ -6,11 +6,12 @@ Config files are in `config/raid/` and are made the first time the game runs. Th
 |---|---|
 | `dungeonraid-common.toml` | The controller, runs, death and rescue (`[death]`), rooms, locks and the generator (`[generator]`: corridors, shrines, waystones) |
 | `dungeonraid-features.toml` | Feature switches and their numbers: `[raid]` (payout, rank, mob scaling, downed state, first-run calm, tier ladder…), `[messages]`, `[kills]`, `[combat]`, `[items]`, `[commands]`, `[shop]`, `[boons]`, `[uniques]`, `[discoveries]`, `[hazards]`, `[perks]`, `[cosmetics]`, `[debug]` |
-| `dungeonraid-heat.toml` | Run heat and late-run escalation (`[heat]`), plus theme hazard meters |
+| `dungeonraid-heat.toml` | Run heat and late-run escalation (`[heat]`), the pact runes (`[difficulty]`: `enabled`, `rank`, `health_per_level`, `damage_per_level`, `elites_per_level`, `heat_per_ranks`, `max_start_heat`, `death_ends_run`), plus theme hazard meters |
 | `dungeonraid-events.toml` | `[room_events]`, `[chests]` (curses, guardians, mimics, loot explosions), `[rival_raiders]` |
+| `dungeonraid-hall.toml` | The [Guild Hall](Guild-Hall): `[hall]` (`enabled`, `rank`, `return_after_run`, `party_radius`), `[members]` (hooded raiders, spectral in single player, overheard lines), `[bar]` (meal prices), `[extras]` (scrying pool, run echoes, party board) |
 | `dungeonraid-bossphases.toml` | One section per boss: phase thresholds, damage, effect length, intensity and each boss's attacks |
 | `dungeonraid-artifacts.json` | Each artifact: on/off, uses per run and per stage, its numbers |
-| `dungeonraid-client.toml` | Client only: `[crates] animation_style` (`CHEST`, `WHEEL` or `ROULETTE`) for [Loot Crates](Loot-Crates) |
+| `dungeonraid-client.toml` | Client only: `[crates] animation_style` (`CHEST`, `WHEEL` or `ROULETTE`) for [Loot Crates](Loot-Crates); `[journal] button` (true), `button_x` / `button_y` (-1 = automatic, after FTB's sidebar icons when FTB Library is installed) for the [Raider's Journal](Raiders-Journal) button |
 
 ## Examples
 

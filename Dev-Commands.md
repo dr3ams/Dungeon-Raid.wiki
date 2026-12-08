@@ -25,7 +25,7 @@ Operator commands (permission level 2) for building and testing content.
 | `/dungeonraid event stop` | Ends the running event |
 | `/dungeonraid boss <id> [0-3]` | Spawns a modelled boss at a phase |
 | `/dungeonraid adminkit` | God-mode effects and netherite gear for testing fights |
-| `/dungeonraid stats` | Opens **Server stats**: players, open runs, TPS and this mod's cost per tick. It only measures while the window is open |
+| `/dungeonraid serverstats` | Opens **Server stats**: players, open runs, TPS and this mod's cost per tick. It only measures while the window is open |
 
 ## Players and progress
 
@@ -45,8 +45,11 @@ Operator commands (permission level 2) for building and testing content.
 | `/dungeonraid guild <player> intros reset` | Hazard introductions show again |
 | `/dungeonraid guild <player> members return` / `members regenerate` | Guild roster |
 | `/dungeonraid guild <player> merc clear` | Cancel a hire |
+| `/dungeonraid guild <player> request` | A Guild member asks this player for a favour now (replaces a pending one) |
+| `/dungeonraid hall reset` | Places the [Guild Hall](Guild-Hall) again from its structure pieces (after editing it, or when it got damaged) |
+| `/dungeonraid editor hall` | Loads the whole Guild Hall into the room editor at your feet; Save writes every piece |
 | `/dungeonraid tracker reset` | Resets the XP tracker panel (config `[raid] xp_tracker`) |
 
 ## Everyone
 
-`/raidhelp`, `/raidstats`, `/dungeonraid stats`, `/dungeonraid lastrun`.
+`/raidhelp`, `/raidstats`, `/dungeonraid stats`, `/dungeonraid lastrun`, `/dungeonraid journal [contracts|wardrobe|history]` (opens the Raider's Journal), `/dungeonraid hall` (go to the [Guild Hall](Guild-Hall)), `/dungeonraid hall leave`, `/dungeonraid hall invite <player>` (the party board's Invite link).

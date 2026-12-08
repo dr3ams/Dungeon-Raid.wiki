@@ -46,7 +46,7 @@ Then you do it again, a little stronger, against something a little harder.
 [Uniques and the Ledger](Uniques-and-the-Ledger) · [Artifacts and Items](Artifacts-and-Items)
 
 **The Dungeon Guild**
-[The Dungeon Guild](The-Dungeon-Guild) · [Banners](Banners) · [Provisioner and Contracts](Provisioner-and-Contracts) · [Blacksmith](Blacksmith) · [Guild Members and Mercenaries](Guild-Members-and-Mercenaries) · [Commendations](Commendations) · [Wardrobe](Wardrobe)
+[The Dungeon Guild](The-Dungeon-Guild) · [Banners](Banners) · [Provisioner and Contracts](Provisioner-and-Contracts) · [Blacksmith](Blacksmith) · [Guild Members and Mercenaries](Guild-Members-and-Mercenaries) · [Commendations](Commendations) · [Wardrobe](Wardrobe) · [Raider's Journal](Raiders-Journal)
 
 **Discoveries**
 [Discoveries and Secrets](Discoveries-and-Secrets)

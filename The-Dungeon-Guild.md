@@ -2,6 +2,8 @@
 
 The **Dungeon Guild** is where your progress outside the dungeon lives. Open it with the **house tab** on the controller. It unlocks at **raid rank 1** and grows with every rank.
 
+The Guild also has a real place: the [Guild Hall](Guild-Hall), where its halls are stations you walk up to and its members are people you meet. **⌂ Go to the Guild Hall** at the bottom of the book takes you there.
+
 > 📷 *Screenshot: the Guild book*
 <!-- ![Guild](images/guild.png) -->
 
@@ -21,7 +23,6 @@ The **Dungeon Guild** is where your progress outside the dungeon lives. Open it 
 | **Provisioner** | rank 2 | A daily shop of maps, uniques, artifacts, keys, wards, books and potions |
 | **Commendations** | rank 2 | Spend Boss Marks on perks |
 | **Blacksmith** | rank 3 | Hone, salvage and forge |
-| **Wardrobe** | rank 1 | Cosmetics for tokens |
 
 **Wallet** (bottom right): your vault tokens, supplies and Boss Marks.
 
@@ -47,7 +48,7 @@ The **Dungeon Guild** is where your progress outside the dungeon lives. Open it 
 - [Blacksmith](Blacksmith): improve your weapons and uniques.
 - [Guild Members and Mercenaries](Guild-Members-and-Mercenaries): hire a raider to fight beside you.
 - [Commendations](Commendations): perks bought with Boss Marks.
-- [Wardrobe](Wardrobe): companions, trails and portal colours.
+- [Wardrobe](Wardrobe): companions, trails, portal colours and weapon effects. It's in your [Raider's Journal](Raiders-Journal) now, not in the Guild.
 
 ## The Guild's people
 

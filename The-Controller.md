@@ -27,6 +27,10 @@ Put a map in and press **Open** to start a run. While a run is open, the control
 
 Next to the portal slot is a second slot for **runes**. Put a map in the portal slot, a rune beside it, and press **Apply**: the map changes and one rune is used. See [Runes](Runes).
 
+## Pacts
+
+Want a harder run? Put a **pact rune** on your map in the Crafting slot, like any other rune. Pacts don't use a prefix or suffix slot. See [Runes](Runes#pact-runes).
+
 ## Storage
 
 The controller has its own storage for maps and runes (currency). The **Stash** button moves every map and rune from your inventory into it. Shop purchases land in this storage first, then in your inventory. Runes needed as a price are taken from here first.

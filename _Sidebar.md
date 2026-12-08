@@ -27,9 +27,11 @@
 - [Uniques and the Ledger](Uniques-and-the-Ledger)
 - [Artifacts and Items](Artifacts-and-Items)
 - [Loot Crates](Loot-Crates)
+- [Raider's Journal](Raiders-Journal)
 
 **The Dungeon Guild**
 - [Overview](The-Dungeon-Guild)
+- [The Guild Hall](Guild-Hall)
 - [Banners](Banners)
 - [Provisioner and Contracts](Provisioner-and-Contracts)
 - [Blacksmith](Blacksmith)

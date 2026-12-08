@@ -113,6 +113,10 @@ Lang: `contract.<ns>.<id>` (title), `.goal` (`%1$s` = count), `.story.0` … `.s
   "rewards": { "tokens": 60, "supplies": 5, "raid_xp": 400 } }
 ```
 
+### Member requests (fix149)
+
+Contract files named `request_<kind>` (`hunt`, `elites`, `boss`, `clear`, `chests`, `supplies`) are the favours Guild members ask for. Give them `"weight": 0` so they never appear on the normal board. Their stories get the member's name as `%2$s` (the count is `%1$s`). Override one to change a request, or set its file to a `neoforge:false` condition to stop that kind being asked.
+
 ## Mercenary kits — `mercenary/<role>.json`
 
 Gear by member rank (needs the Raid Companion mod). Roles: `warrior`, `archer`, `bulwark`, `bard`.
@@ -152,8 +156,8 @@ Lang: `cosmetic.<ns>.<id>` and `.desc`.
 
 | Field | Meaning |
 |---|---|
-| `category` | `companion`, `trail` or `portal` |
-| `style` | What's drawn. Companions: `firefly` (uses `color`), `ember`, `bee`, `amethyst`, `frost_drone`, `soul_lantern`, `gilded_star`. Trails: `dust` (uses `color`), `notes`, `petals`, `embers`, `frost`, `soul`, `stars`. Portals: `dust` (uses `color`) |
+| `category` | `companion`, `trail`, `portal` or `weapon` |
+| `style` | What's drawn. Companions: `firefly` (uses `color`), `ember`, `bee`, `amethyst`, `frost_drone`, `soul_lantern`, `gilded_star`. Trails: `dust` (uses `color`), `notes`, `petals`, `embers`, `frost`, `soul`, `stars`. Portals: `dust` (uses `color`). Weapons: `edge_dust` (uses `color`), `edge_flame`, `edge_frost`, `edge_petal`, `edge_storm`, `edge_soul`, `edge_arcane`, `edge_void` |
 | `price`, `rank`, `order` | Tokens, raid rank, list position |
 | `color` | RGB as a number (`0xA8E6FF` = 11069183) |
 

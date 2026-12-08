@@ -23,6 +23,10 @@ Other help:
 - **Insurance-free Death** ([Commendations](Commendations) perk): deaths cost less XP.
 - **Dungeon Recall** (artifact): go back to the stage start on purpose.
 
+## The Last Breath (death ends the run)
+
+If the map carries the **Last Breath** pact ([Rune of the Last Breath](Runes#pact-runes)), falling doesn't kill you: the run ends for everyone instead, and the run's payout and summary come as usual. You don't die, so no grave and no lost items. Guardian Angel, Second Wind and Second Chance still save you first, and an Insurance Seal saves the run once.
+
 ## Downed (party play)
 
 When **more than one player of the run is standing in the dungeon**, a killing blow **knocks you down** instead of killing you.

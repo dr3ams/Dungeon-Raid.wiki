@@ -59,6 +59,18 @@ Only lets an entry drop when the loot is rolled in a run whose current map is ti
   "conditions": [ { "condition": "dungeonraid:map_tier", "min": 3 } ] }
 ```
 
+## `dungeonraid:run_chance` — a loot condition
+
+A random chance that grows with the run: `chance + per_tier × (tier − 1) + per_heat × heat`, capped at `max`. Tier and heat are the run's at the loot's position; outside a run it's just `chance`. Put it on a pool to gate the whole pool.
+
+```json
+"conditions": [ { "condition": "dungeonraid:run_chance", "chance": 0.04, "per_tier": 0.01, "per_heat": 0.006, "max": 0.25 } ]
+```
+
+## Elite drops — `dungeonraid:entities/elite_bonus`
+
+Rolled once for every elite a player kills. The default has one pool gated by `run_chance` (4% on tier 1, +1% per tier, +0.6% per heat, at most 25%) with a Common crate (70), a Rare crate (18) and another Rare (12) from tier 3. Override the file, or edit it in the editor's **Boss drops** list: select the pool's header to get Chance, + per tier, + per heat and Chance max controls.
+
 ## Loot Crates
 
 A crate file `data/<namespace>/dungeonraid/crate/<id>.json` says which table a crate rolls, which key opens it, and how many items an opening gives. The item `dungeonraid:lootbox_<id>` opens crate `dungeonraid:<id>` (common, rare, epic, legendary).

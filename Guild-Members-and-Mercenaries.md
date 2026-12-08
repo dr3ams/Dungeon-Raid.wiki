@@ -15,6 +15,18 @@ The left page is the **Notice Board**: the newest 40 posts. Members leave on the
 
 Members rank up over time and come and go: about a third of the roster is away at any moment, but there's always someone to hire.
 
+Life in the hall goes on too: members post what they're up to (sparring, fletching, rehearsing a song, arguing over a map), come back **injured** now and then (out for a day or two), **upgrade their gear** with what they find, and veterans eventually **retire**, with a new recruit taking their place. Hover a member to see what they're doing right now.
+
+## Members remember you
+
+- When you hire someone, they greet you by how well you know each other: **stranger**, **knows you**, **friend** or **old friend**, and they remember the last map you ran together.
+- When you rank up, the member who knows you best celebrates on the Notice Board and in chat.
+- Away for a few days? A friend says hello when you're back.
+
+## Requests
+
+About once a day a member may **ask you for a favour**: hunt some mobs, take down elites or a boss, clear a map, open chests or bring back supplies. You'll see it on the Notice Board and in chat, with a link that opens your [Raider's Journal](Raiders-Journal) at Contracts. **Accept** it and it joins your contracts without taking a slot. When it's done, claim it at the Guild board: you get the rewards, the member likes you more, and **their next hire is free**. Requests you don't accept lapse at midnight.
+
 ## Hiring a mercenary
 
 *Hiring needs the **Raid Companion** mod. Without it, the roster and Notice Board still work.*

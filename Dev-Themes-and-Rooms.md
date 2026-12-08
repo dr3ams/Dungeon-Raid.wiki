@@ -127,11 +127,12 @@ Creative operators outside the dungeon can open the **room editor** (New · Load
 - **New:** pick a name, theme, kind, cell shape and height and get a walled shell with door markers to build in.
 - **Save:** first opens the room's settings (weight, enemies, budget, loot table, merchant), then saves and reloads.
 - A **Tools** sidebar on the left, in four sections:
-  - **Loot:** chest loot tables, boss drops and **Loot crates** (each crate's key and tiers, and the table it rolls). Drag items into rows, scroll for weight, set counts. **Odds** shows each slot's real chance.
+  - **Loot:** chest loot tables, boss drops (also `elite_bonus`, the elites' crate table, with its chance knobs) and **Loot crates** (each crate's key and tiers, and the table it rolls). Drag items into rows, scroll for weight, set counts. **Odds** shows each slot's real chance. Long lists get a scrollbar right of the grid (or Ctrl+scroll).
   - **Shops:** merchants, and **Shop and Provisioner** (the controller shop and the Guild Provisioner's offers: tokens, supplies, rank, stock, group and offers per day).
   - **Tuning:** the **Map tier tuner** (every tier's values side by side; Copy gives ready-to-paste files) and the **Rank curve tuner** (time to reach each rank for a run you measured; Save to file writes the curve).
-  - **Server:** **Server stats** (players, open runs and this mod's cost per tick, live; also `/dungeonraid stats`).
+  - **Server:** **Server stats** (players, open runs and this mod's cost per tick, live; also `/dungeonraid serverstats`).
 - Saved files go to `<world>/datapacks/dungeonraid_editor/` (old versions in `backups/`) and the data is reloaded.
+- **The Guild Hall:** `guild_hall` at the top of the list (or `/dungeonraid editor hall`) loads the whole [Guild Hall](Guild-Hall) at your feet: every piece at its offset, with its markers (structure blocks in Data mode: `station <name>`, `npc_spot <tag>`, `npc provisioner|blacksmith`, `hall_entry <facing>`, `hall_exit`, `dummy`). **Save** writes every piece to `<world>/generated/dungeonraid/structures/guild_hall/` (older copies in `editor_backups/`); the hall in its own world is placed again the next time nobody is in it, or at once with `/dungeonraid hall reset`. Copy the pieces to `src/main/resources/data/dungeonraid/structure/guild_hall/` to ship them.
 
 ## Theme props
 
